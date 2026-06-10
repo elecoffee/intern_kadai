@@ -7,6 +7,8 @@ require COREPATH.'bootstrap.php';
 	// Example: 'View' => APPPATH.'classes/view.php',
 ));
 
+\Autoloader::add_namespace('Todo', APPPATH.'classes/todo'.DS, true);
+
 // Register the autoloader
 \Autoloader::register();
 
